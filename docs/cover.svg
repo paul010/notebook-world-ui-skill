@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Notebook World abstract journey</title>
+  <desc id="desc">Original ink drawing of paper notes connected by a winding coral path to a small lighthouse.</desc>
+  <rect width="1200" height="720" rx="34" fill="#fbfaf4"/>
+  <g stroke="#7390aa" opacity=".22">
+    <path d="M0 90H1200M0 150H1200M0 210H1200M0 270H1200M0 330H1200M0 390H1200M0 450H1200M0 510H1200M0 570H1200M0 630H1200"/>
+  </g>
+  <path d="M88 0V720" stroke="#c54e34" opacity=".32" stroke-width="3"/>
+  <g fill="none" stroke="#182332" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M173 222c84-92 189-109 286-35 102 78 62 206 178 236 103 27 157-48 246-74 80-24 152 20 186 89" stroke="#c54e34" stroke-width="15" stroke-dasharray="2 26"/>
+    <path d="M138 156l205-24 19 163-205 24z" fill="#fffdf7" stroke-width="6"/>
+    <path d="M156 174l87 54 101-77M169 284l67-66M346 272l-100-54" stroke-width="5"/>
+    <path d="M416 90h250v177H416z" fill="#f6eed9" stroke-width="6"/>
+    <path d="M450 132h171M450 171h139M450 210h156" stroke-width="5" opacity=".65"/>
+    <path d="M392 104l88-18" stroke="#e6b66c" stroke-width="26" opacity=".75"/>
+    <path d="M575 335l190-38 28 139-190 38z" fill="#fffdf7" stroke-width="6"/>
+    <circle cx="680" cy="380" r="41" stroke-width="6"/>
+    <path d="M680 347v35l26 18M626 447l21-40M755 425l-23-34" stroke-width="5"/>
+    <path d="M926 476h98l-15-197h-68z" fill="#fffdf7" stroke-width="7"/>
+    <path d="M930 476h91M945 327h64M950 279l24-54 30 54M957 358h44M959 397h40" stroke-width="6"/>
+    <path d="M974 225V176M926 203l-37-31M1022 203l40-29" stroke="#c54e34" stroke-width="8"/>
+    <path d="M148 524c52-45 107-30 134 9M172 566c45-34 87-23 110 5M808 141c46-44 90-42 132-7M837 181c34-29 67-27 96-5" stroke-width="4" opacity=".6"/>
+  </g>
+  <g fill="#c54e34">
+    <circle cx="165" cy="221" r="12"/><circle cx="532" cy="342" r="12"/><circle cx="839" cy="369" r="12"/><circle cx="1064" cy="438" r="12"/>
+  </g>
+  <g font-family="Georgia, serif" fill="#182332">
+    <text x="130" y="652" font-size="31" font-style="italic">one thought</text>
+    <text x="482" y="652" font-size="31" font-style="italic">three useful notes</text>
+    <text x="911" y="652" font-size="31" font-style="italic">a clear destination</text>
+  </g>
+</svg>

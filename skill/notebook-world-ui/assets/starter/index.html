@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A tactile notebook-story interface starter with accessible interactions and responsive paper layouts." />
+    <meta name="theme-color" content="#f8f7f1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Notebook World UI Skill" />
+    <meta property="og:description" content="An open Codex Skill and starter for tactile paper and doodle storytelling interfaces." />
+    <meta property="og:url" content="https://paul010.github.io/notebook-world-ui-skill/" />
+    <meta property="og:image" content="https://paul010.github.io/notebook-world-ui-skill/cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Notebook World UI</title>
+    <link rel="icon" href="./cover.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="paper-field" aria-hidden="true"></div>
+
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>Notebook World</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <a href="#story">Story map</a>
+          <a href="#workbench">Workbench</a>
+        </nav>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to dark paper">◐</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" id="top">
+        <div class="hero-copy">
+          <p class="kicker">An open design skill</p>
+          <h1>Turn a page into a <span>story you can touch.</span></h1>
+          <p class="hero-lede">Warm paper, ink, tape and doodles guide people through the work without hiding the work.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#choose">Choose a path</a>
+            <a class="button button-paper" href="https://github.com/paul010/notebook-world-ui-skill">View source</a>
+          </div>
+        </div>
+
+        <figure class="hero-art paper-sheet">
+          <span class="tape tape-top" aria-hidden="true"></span>
+          <img src="./cover.svg" alt="An original ink illustration of notes connected by a winding path to a small lighthouse" />
+          <figcaption>One path. A few useful notes. No template wall.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section shell" id="choose" aria-labelledby="choose-title">
+        <div class="section-heading">
+          <p class="hand-note">start where you are</p>
+          <h2 id="choose-title">Choose your way in</h2>
+          <p>The same story can support three different intentions.</p>
+        </div>
+        <div class="path-notes" role="group" aria-label="Choose a path">
+          <button class="path-note" type="button" data-path="learn" aria-pressed="true">
+            <span>01</span><strong>Learn it</strong><small>Follow the idea from first mark to final check.</small>
+          </button>
+          <button class="path-note" type="button" data-path="teach" aria-pressed="false">
+            <span>02</span><strong>Teach it</strong><small>Use clear moments, prompts and observation points.</small>
+          </button>
+          <button class="path-note" type="button" data-path="ship" aria-pressed="false">
+            <span>03</span><strong>Ship it</strong><small>Keep the texture, then pass every production gate.</small>
+          </button>
+        </div>
+        <p class="selection-status" data-path-status aria-live="polite">Learning path selected. Begin with the story map.</p>
+      </section>
+
+      <section class="section story-section" id="story" aria-labelledby="story-title">
+        <div class="shell">
+          <div class="section-heading compact">
+            <p class="hand-note">the route through the page</p>
+            <h2 id="story-title">Three marks make a journey</h2>
+          </div>
+          <div class="story-map">
+            <svg class="drawn-path" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M85 145 C245 12 355 204 510 92 S780 18 918 126" />
+            </svg>
+            <article class="story-note story-one">
+              <span class="stage-number">1</span>
+              <p class="eyebrow">Orient</p>
+              <h3>Give the visitor a reason to care.</h3>
+              <p>One outcome, one sentence, one visible next step.</p>
+            </article>
+            <article class="story-note story-two">
+              <span class="stage-number">2</span>
+              <p class="eyebrow">Work</p>
+              <h3>Pair the task with the evidence.</h3>
+              <p>Use a spread so people can see what to do and what good looks like.</p>
+            </article>
+            <article class="story-note story-three">
+              <span class="stage-number">3</span>
+              <p class="eyebrow">Carry</p>
+              <h3>Leave them with a reusable method.</h3>
+              <p>End with a kit, decision, or next action they can actually keep.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="workbench" aria-labelledby="workbench-title">
+        <div class="section-heading">
+          <p class="hand-note">open the notebook</p>
+          <h2 id="workbench-title">A spread that does real work</h2>
+          <p>Decoration sits at the edge. The task stays in the center.</p>
+        </div>
+
+        <article class="notebook-spread">
+          <section class="notebook-page task-page" aria-labelledby="task-title">
+            <span class="page-tab">Task page</span>
+            <p class="page-label">FIELD NOTE 01</p>
+            <h3 id="task-title">Redesign a long training page</h3>
+            <p class="task-summary">Make the material feel human while preserving every download, prompt and learner checkpoint.</p>
+            <dl class="brief-list">
+              <div><dt>Audience</dt><dd>New learners and returning practitioners</dd></div>
+              <div><dt>Arc</dt><dd>Orient, practice, verify, take away</dd></div>
+              <div><dt>Boundary</dt><dd>No copied illustrations or hidden controls</dd></div>
+            </dl>
+            <aside class="margin-scrap">The page should still make sense with every doodle removed.</aside>
+          </section>
+
+          <section class="notebook-page work-page" aria-labelledby="prompt-title">
+            <span class="page-tab accent-tab">Work page</span>
+            <div class="prompt-heading">
+              <div>
+                <p class="page-label">STARTING PROMPT</p>
+                <h3 id="prompt-title">Give the system a clear design read</h3>
+              </div>
+              <button class="button button-ink copy-button" type="button" data-copy>Copy prompt</button>
+            </div>
+            <pre class="prompt-sheet"><code data-prompt>Turn this page into a tactile notebook story.
+Preserve every working action.
+Use one paper metaphor and one accent color.
+Build a clear path, not a grid of equal cards.
+Verify desktop, mobile, keyboard and reduced motion.</code></pre>
+            <div class="observation-note">
+              <strong>Look for</strong>
+              <p>The information becomes easier to follow before it becomes more decorative.</p>
+            </div>
+          </section>
+        </article>
+      </section>
+
+      <section class="section shell" aria-labelledby="check-title">
+        <div class="check-layout">
+          <div class="section-heading compact">
+            <p class="hand-note">before you call it done</p>
+            <h2 id="check-title">Production proof</h2>
+            <p>A handmade feeling still needs engineering discipline.</p>
+          </div>
+          <div class="checklist paper-sheet">
+            <label><input type="checkbox" data-check="build" />Production build succeeds</label>
+            <label><input type="checkbox" data-check="mobile" />Mobile is one clean column</label>
+            <label><input type="checkbox" data-check="keyboard" />Keyboard focus stays visible</label>
+            <label><input type="checkbox" data-check="live" />Deployed page and assets are verified</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="section schedule-section" aria-labelledby="schedule-title">
+        <div class="shell">
+          <div class="section-heading compact">
+            <p class="hand-note">a timeline that feels handled</p>
+            <h2 id="schedule-title">Four notes to launch</h2>
+          </div>
+          <div class="schedule-strip" tabindex="0" aria-label="Four step launch timeline">
+            <article><time>09:00</time><strong>Read</strong><p>Map the real content and actions.</p></article>
+            <article><time>10:30</time><strong>Compose</strong><p>Choose the metaphor and story arc.</p></article>
+            <article><time>13:00</time><strong>Build</strong><p>Apply paper, ink and interaction.</p></article>
+            <article><time>16:00</time><strong>Prove</strong><p>Test, publish and check the live route.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell take-away" aria-labelledby="take-title">
+        <div>
+          <p class="hand-note">take the method with you</p>
+          <h2 id="take-title">Build a page that feels made, not generated.</h2>
+        </div>
+        <a class="button button-primary" href="https://github.com/paul010/notebook-world-ui-skill/tree/main/skill/notebook-world-ui">Open the Skill</a>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <p>Notebook World UI Skill</p>
+      <p>Open source under MIT. Create your own illustrations.</p>
+    </footer>
+  </body>
+</html>

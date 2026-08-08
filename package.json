@@ -1,0 +1,19 @@
+{
+  "name": "notebook-world-ui-skill",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "An open Codex Skill and static starter for tactile notebook-story interfaces.",
+  "scripts": {
+    "check": "node skill/notebook-world-ui/scripts/audit-template.mjs docs",
+    "copy:starter": "node skill/notebook-world-ui/scripts/copy-starter.mjs"
+  },
+  "keywords": [
+    "codex-skill",
+    "ui-design",
+    "handwritten",
+    "notebook",
+    "accessible-design"
+  ],
+  "license": "MIT"
+}

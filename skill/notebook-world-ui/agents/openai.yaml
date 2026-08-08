@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notebook World UI"
+  short_description: "Build tactile paper and doodle storytelling interfaces"
+  default_prompt: "Use $notebook-world-ui to redesign this page as a tactile notebook story."
